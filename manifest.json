@@ -1,0 +1,11 @@
+{
+    "display_name": "画皮",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "网瘾妇女",
+    "version": "1.0.0",
+    "homePage": "https://github.com/fuguier868/ST-HuaPi",
+    "auto_update": true
+}
